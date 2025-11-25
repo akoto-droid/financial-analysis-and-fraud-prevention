@@ -1,5 +1,5 @@
 ##financial-analysis-and-fraud-prevention
 Project on financial analysis and fraud prevention projection using excel, power and SQL and Microsoft fabric
 Add link
-[downdload here](https://app.powerbi.com/groups/me/reports/eae89237-e3a5-4648-8d21-51260564ade9/a6c7d91a56b1cb50e9a9?experience=power-bi)
+[downdload here](https://docs.google.com/spreadsheets/d/e/2PACX-1vRag0j8XS4BPULylHcP8ZjmxfVpH1y0n8X7CCJ0ye9jOIYyEOPp1Qk06D5oZuyZ3A/pubhtml?gid=1482098713&single=true)
 
